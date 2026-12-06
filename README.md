@@ -9,7 +9,7 @@
 ## 🧠 À propos de moi
 
 - 🔭 En alternance chez : **McDonald's**
-- 💻 Mission : **Chef de projet et développeur logiciel**
+- 💻 Mission : **Junior software engineer at McDo**
 - 🌱 J’apprends : **Electron**
 - ⚡ Fun fact : **Ban pour cheat de Root.Me**
 
